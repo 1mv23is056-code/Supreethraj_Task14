@@ -15,8 +15,10 @@ This is a JavaScript-based utility designed to analyze numerical properties thro
 
 ## Breakpoint Strategy & Testing
 The core logic relies on the modulo (`%`) operator to drive conditional branching:
-* **Divisibility:** Using `number % i` to find factors and determine primality.
-* **Extraction:** Using `number % 10` to isolate digits for summation and Armstrong calculations.
+* Using `number % i` to find factors and determine primality.
+* Using `number % 10` to isolate digits for summation and Armstrong calculations.
+* use of an array to output factors
+* use of toString and length to find numbers to digits
 
 ## Challenges & What I Learned
 * Mastering the syntax of `for` and `while` loops in JavaScript.
